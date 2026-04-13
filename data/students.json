@@ -1,0 +1,34 @@
+[
+  {
+    "id": "S001",
+    "name": "Aarav Shah",
+    "email": "aarav.shah@smartcampus.edu",
+    "branch": "Computer Science",
+    "semester": 3,
+    "phone": "9876543210"
+  },
+  {
+    "id": "S002",
+    "name": "Priya Patel",
+    "email": "priya.patel@smartcampus.edu",
+    "branch": "Information Technology",
+    "semester": 3,
+    "phone": "9876543211"
+  },
+  {
+    "id": "S003",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@smartcampus.edu",
+    "branch": "Electronics",
+    "semester": 5,
+    "phone": "9876543212"
+  },
+  {
+    "id": "S004",
+    "name": "Neha Gupta",
+    "email": "neha@smartcampus.edu",
+    "branch": "Computer Science",
+    "semester": 3,
+    "phone": "9876543220"
+  }
+]

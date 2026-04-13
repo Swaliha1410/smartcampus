@@ -1,0 +1,23 @@
+[
+  {
+    "id": "N001",
+    "title": "Exam Schedule Released",
+    "message": "The semester 3 exam schedule has been published. Check the notice board.",
+    "date": "2024-01-10",
+    "postedBy": "Admin"
+  },
+  {
+    "id": "N002",
+    "title": "Holiday Notice",
+    "message": "The campus will remain closed on 26th January for Republic Day.",
+    "date": "2024-01-12",
+    "postedBy": "Principal"
+  },
+  {
+    "id": "N003",
+    "title": "Node.js Workshop",
+    "message": "A workshop on Node.js and REST APIs will be held on 20th January in Lab 3.",
+    "date": "2024-01-14",
+    "postedBy": "CS Department"
+  }
+]

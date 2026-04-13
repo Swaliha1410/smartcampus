@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — SmartCampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="wrapper">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <h1>🎓 SmartCampus</h1>
+      <span>Student Management System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="students.html"><span class="icon">👨‍🎓</span> Students</a>
+      <a href="courses.html"><span class="icon">📚</span> Courses</a>
+      <a href="results.html"><span class="icon">📊</span> Results</a>
+      <a href="attendance.html"><span class="icon">✅</span> Attendance</a>
+      <a href="notices.html"><span class="icon">📢</span> Notices</a>
+    </nav>
+    <div class="sidebar-footer">SmartCampus v1.0.0</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <h2>Courses</h2>
+      <span class="topbar-right">Manage academic courses</span>
+    </header>
+
+    <div class="content">
+
+      <!-- Add Course Form -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header"><h3>Add New Course</h3></div>
+        <form id="course-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="c-name">Course Name *</label>
+              <input id="c-name" name="name" type="text" placeholder="e.g. Data Structures" required />
+            </div>
+            <div class="form-group">
+              <label for="c-code">Course Code *</label>
+              <input id="c-code" name="code" type="text" placeholder="e.g. CS301" required />
+            </div>
+            <div class="form-group">
+              <label for="c-credits">Credits *</label>
+              <select id="c-credits" name="credits" required>
+                <option value="">Select credits</option>
+                <option value="1">1</option><option value="2">2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="c-semester">Semester</label>
+              <select id="c-semester" name="semester">
+                <option value="1">1</option><option value="2">2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+                <option value="7">7</option><option value="8">8</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="c-teacher">Teacher *</label>
+              <input id="c-teacher" name="teacher" type="text" placeholder="e.g. Dr. Smith" required />
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">➕ Add Course</button>
+          </div>
+        </form>
+        <div class="alert" id="course-alert"></div>
+      </div>
+
+      <!-- Courses Table -->
+      <div class="card">
+        <div class="section-header">
+          <h3>All Courses</h3>
+          <button class="btn btn-accent btn-sm" onclick="loadCourses()">🔄 Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th><th>Name</th><th>Code</th>
+                <th>Credits</th><th>Semester</th><th>Teacher</th>
+              </tr>
+            </thead>
+            <tbody id="courses-tbody">
+              <tr><td colspan="6"><span class="spinner"></span> Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

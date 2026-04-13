@@ -1,0 +1,26 @@
+[
+  {
+    "id": "C001",
+    "name": "Data Structures",
+    "code": "CS301",
+    "credits": 4,
+    "semester": 3,
+    "teacher": "Prof. Sharma"
+  },
+  {
+    "id": "C002",
+    "name": "Node.js & Web Development",
+    "code": "CS302",
+    "credits": 3,
+    "semester": 3,
+    "teacher": "Prof. Verma"
+  },
+  {
+    "id": "C003",
+    "name": "Database Management",
+    "code": "CS303",
+    "credits": 4,
+    "semester": 3,
+    "teacher": "Prof. Joshi"
+  }
+]

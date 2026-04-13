@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notices — SmartCampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="wrapper">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <h1>🎓 SmartCampus</h1>
+      <span>Student Management System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="students.html"><span class="icon">👨‍🎓</span> Students</a>
+      <a href="courses.html"><span class="icon">📚</span> Courses</a>
+      <a href="results.html"><span class="icon">📊</span> Results</a>
+      <a href="attendance.html"><span class="icon">✅</span> Attendance</a>
+      <a href="notices.html"><span class="icon">📢</span> Notices</a>
+    </nav>
+    <div class="sidebar-footer">SmartCampus v1.0.0</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <h2>Notices</h2>
+      <span class="topbar-right">Campus announcements</span>
+    </header>
+
+    <div class="content">
+
+      <!-- Post Notice Form -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header"><h3>Post a Notice</h3></div>
+        <form id="notice-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="n-title">Title *</label>
+              <input id="n-title" name="title" type="text" placeholder="e.g. Exam Schedule Update" required />
+            </div>
+            <div class="form-group">
+              <label for="n-postedby">Posted By *</label>
+              <input id="n-postedby" name="postedBy" type="text" placeholder="e.g. Admin / HOD" required />
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:14px">
+            <label for="n-message">Message *</label>
+            <input id="n-message" name="message" type="text" placeholder="Write the notice content here..." required />
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">📢 Post Notice</button>
+          </div>
+        </form>
+        <div class="alert" id="notice-alert"></div>
+      </div>
+
+      <!-- Notices List -->
+      <div class="section-header"><h3>All Notices</h3></div>
+      <div id="notices-list">
+        <span class="spinner"></span> Loading...
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

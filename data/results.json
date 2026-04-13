@@ -1,0 +1,34 @@
+[
+  {
+    "id": "R001",
+    "studentId": "S001",
+    "courseId": "C001",
+    "marks": 88,
+    "grade": "A",
+    "semester": 3
+  },
+  {
+    "id": "R002",
+    "studentId": "S001",
+    "courseId": "C002",
+    "marks": 92,
+    "grade": "A+",
+    "semester": 3
+  },
+  {
+    "id": "R003",
+    "studentId": "S002",
+    "courseId": "C001",
+    "marks": 75,
+    "grade": "B",
+    "semester": 3
+  },
+  {
+    "id": "R004",
+    "studentId": "S003",
+    "courseId": "C003",
+    "marks": 55,
+    "grade": "C",
+    "semester": 5
+  }
+]

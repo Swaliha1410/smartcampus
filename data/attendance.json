@@ -1,0 +1,23 @@
+[
+  {
+    "id": "A001",
+    "studentId": "S001",
+    "courseId": "C001",
+    "date": "2024-01-15",
+    "status": "present"
+  },
+  {
+    "id": "A002",
+    "studentId": "S002",
+    "courseId": "C001",
+    "date": "2024-01-15",
+    "status": "absent"
+  },
+  {
+    "id": "A003",
+    "studentId": "S003",
+    "courseId": "C003",
+    "date": "2024-01-15",
+    "status": "present"
+  }
+]

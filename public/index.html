@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — SmartCampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="wrapper">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <h1>🎓 SmartCampus</h1>
+      <span>Student Management System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="students.html"><span class="icon">👨‍🎓</span> Students</a>
+      <a href="courses.html"><span class="icon">📚</span> Courses</a>
+      <a href="results.html"><span class="icon">📊</span> Results</a>
+      <a href="attendance.html"><span class="icon">✅</span> Attendance</a>
+      <a href="notices.html"><span class="icon">📢</span> Notices</a>
+    </nav>
+    <div class="sidebar-footer">SmartCampus v1.0.0</div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <h2>Dashboard</h2>
+      <span class="topbar-right">Overview</span>
+    </header>
+
+    <div class="content">
+
+      <!-- Summary Cards -->
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="summary-icon blue">👨‍🎓</div>
+          <div class="summary-info">
+            <p>Total Students</p>
+            <h3 id="count-students">—</h3>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon teal">📚</div>
+          <div class="summary-info">
+            <p>Total Courses</p>
+            <h3 id="count-courses">—</h3>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon purple">📊</div>
+          <div class="summary-info">
+            <p>Total Results</p>
+            <h3 id="count-results">—</h3>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon orange">✅</div>
+          <div class="summary-info">
+            <p>Attendance Records</p>
+            <h3 id="count-attendance">—</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="card">
+        <div class="section-header"><h3>Quick Navigation</h3></div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <a href="students.html"   class="btn btn-primary">👨‍🎓 Manage Students</a>
+          <a href="courses.html"    class="btn btn-accent">📚 Manage Courses</a>
+          <a href="results.html"    class="btn btn-primary">📊 View Results</a>
+          <a href="attendance.html" class="btn btn-accent">✅ Attendance</a>
+          <a href="notices.html"    class="btn btn-primary">📢 Notices</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance — SmartCampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="wrapper">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <h1>🎓 SmartCampus</h1>
+      <span>Student Management System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="students.html"><span class="icon">👨‍🎓</span> Students</a>
+      <a href="courses.html"><span class="icon">📚</span> Courses</a>
+      <a href="results.html"><span class="icon">📊</span> Results</a>
+      <a href="attendance.html"><span class="icon">✅</span> Attendance</a>
+      <a href="notices.html"><span class="icon">📢</span> Notices</a>
+    </nav>
+    <div class="sidebar-footer">SmartCampus v1.0.0</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <h2>Attendance</h2>
+      <span class="topbar-right">Track student attendance</span>
+    </header>
+
+    <div class="content">
+
+      <!-- Mark Attendance Form -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header"><h3>Mark Attendance</h3></div>
+        <form id="attendance-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="a-student">Student ID *</label>
+              <input id="a-student" name="studentId" type="text" placeholder="e.g. S001" required />
+            </div>
+            <div class="form-group">
+              <label for="a-course">Course ID *</label>
+              <input id="a-course" name="courseId" type="text" placeholder="e.g. C001" required />
+            </div>
+            <div class="form-group">
+              <label for="a-date">Date *</label>
+              <input id="a-date" name="date" type="date" required />
+            </div>
+            <div class="form-group">
+              <label for="a-status">Status *</label>
+              <select id="a-status" name="status" required>
+                <option value="">Select status</option>
+                <option value="present">Present</option>
+                <option value="absent">Absent</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">✅ Mark Attendance</button>
+          </div>
+        </form>
+        <div class="alert" id="attendance-alert"></div>
+      </div>
+
+      <!-- Attendance Table -->
+      <div class="card">
+        <div class="section-header">
+          <h3>Attendance Records</h3>
+          <button class="btn btn-accent btn-sm" onclick="loadAttendance()">🔄 Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th><th>Student ID</th><th>Course ID</th>
+                <th>Date</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="attendance-tbody">
+              <tr><td colspan="5"><span class="spinner"></span> Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

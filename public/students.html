@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Students — SmartCampus</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="overlay" id="overlay"></div>
+<div class="wrapper">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <h1>🎓 SmartCampus</h1>
+      <span>Student Management System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="index.html"><span class="icon">🏠</span> Dashboard</a>
+      <a href="students.html"><span class="icon">👨‍🎓</span> Students</a>
+      <a href="courses.html"><span class="icon">📚</span> Courses</a>
+      <a href="results.html"><span class="icon">📊</span> Results</a>
+      <a href="attendance.html"><span class="icon">✅</span> Attendance</a>
+      <a href="notices.html"><span class="icon">📢</span> Notices</a>
+    </nav>
+    <div class="sidebar-footer">SmartCampus v1.0.0</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="hamburger" id="hamburger">☰</button>
+      <h2>Students</h2>
+      <span class="topbar-right">Manage enrolled students</span>
+    </header>
+
+    <div class="content">
+
+      <!-- Add Student Form -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="section-header"><h3>Add New Student</h3></div>
+        <form id="student-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="s-name">Full Name *</label>
+              <input id="s-name" name="name" type="text" placeholder="e.g. John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="s-email">Email *</label>
+              <input id="s-email" name="email" type="email" placeholder="e.g. john@campus.edu" required />
+            </div>
+            <div class="form-group">
+              <label for="s-branch">Branch *</label>
+              <input id="s-branch" name="branch" type="text" placeholder="e.g. Computer Science" required />
+            </div>
+            <div class="form-group">
+              <label for="s-semester">Semester *</label>
+              <select id="s-semester" name="semester" required>
+                <option value="">Select semester</option>
+                <option value="1">1</option><option value="2">2</option>
+                <option value="3">3</option><option value="4">4</option>
+                <option value="5">5</option><option value="6">6</option>
+                <option value="7">7</option><option value="8">8</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="s-phone">Phone</label>
+              <input id="s-phone" name="phone" type="text" placeholder="e.g. 9876543210" />
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">➕ Add Student</button>
+          </div>
+        </form>
+        <div class="alert" id="student-alert"></div>
+      </div>
+
+      <!-- Students Table -->
+      <div class="card">
+        <div class="section-header">
+          <h3>All Students</h3>
+          <button class="btn btn-accent btn-sm" onclick="loadStudents()">🔄 Refresh</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th><th>Name</th><th>Email</th>
+                <th>Branch</th><th>Semester</th><th>Phone</th><th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="students-tbody">
+              <tr><td colspan="7"><span class="spinner"></span> Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
